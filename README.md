@@ -44,7 +44,7 @@ This task helped me understand how to design voice-based user interfaces, includ
 
 <img width="440" height="956" alt="Task 4 - Voice-Controlled App Interface" src="https://github.com/user-attachments/assets/364793e6-cee6-4e0e-a57e-7646e41bb4b0" />
 <img width="440" height="956" alt="Task 4 - Voice-Controlled App Interface-1" src="https://github.com/user-attachments/assets/18fe7845-1e24-4803-b167-c72d4d4a5e5a" />
-<img width="440" height="956" alt="Task 4 - Voice-Controlled App Interface-3" src="https://github.com/user-attachments/assets/7f782d67-23ec-442e-98f0-4754c9802e9b" />
+
 <img width="440" height="956" alt="Task 4 - Voice-Controlled App Interface-3" src="https://github.com/user-attachments/assets/3ba2f840-e215-46e8-9ee7-c683369cd793" />
 <img width="440" height="956" alt="Task 4 - Voice-Controlled App Interface-2" src="https://github.com/user-attachments/assets/046bd08f-358f-44b1-9f3d-0244894e9442" />
 <img width="440" height="956" alt="Task 4 - Voice-Controlled App Interface-4" src="https://github.com/user-attachments/assets/7c8dd24b-9366-4e14-9979-d85649c2c84e" />
